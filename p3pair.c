@@ -241,6 +241,7 @@ int main(int argc, char **argv)
 				Sleep(3000);
 				continue;
 			}
+			if (waitingRadio) logmsg("Bluetooth radio found");
 			waitingRadio = 0;
 		}
 
